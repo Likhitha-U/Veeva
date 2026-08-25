@@ -4,7 +4,7 @@ public class Main {
     {
         HashMap<String,HashMap<Integer,Student>> hm=new HashMap<>(); 
         Scanner sc=new Scanner(System.in);
-        System.out.print("Enter no of studnets: ");
+        System.out.print("Enter no of students: ");
         int n=sc.nextInt();
         for(int i=0;i<n;i++)
         {
@@ -37,7 +37,7 @@ public class Main {
                System.out.println(hm.get(course).get(id)); 
                c++;  
             }
-            System.out.println("No of studnets in "+course+":"+c );
+            System.out.println("No of students in "+course+":"+c );
             if(c>max)
             {
                 max=c;
@@ -49,7 +49,7 @@ public class Main {
                 m.add(course);
             }
         }
-        System.out.println("Courses with highest no of studnets:"+Arrays.toString(m.toArray()));
+        System.out.println("Courses with highest no of students:"+Arrays.toString(m.toArray()));
 
     }
 }
